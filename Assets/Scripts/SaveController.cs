@@ -8,7 +8,11 @@ using UnityEngine;
 
 public class SaveController : MonoBehaviour
 {
-    private string saveLocation;
+    private string currentSaveLocation;
+    public string loadSaveLocation;
+    private string saveLocation1 = "saveData1.json";
+    private string saveLocation2 = "saveData2.json";
+    private string saveLocation3 = "saveData3.json";
     private InventoryController inventoryController;
     private HotbarController hotbarController;
     private Chest[] chests;
@@ -18,19 +22,25 @@ public class SaveController : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        SaveCheck();
         InitializeComponents();
         LoadGame();
     }
 
     private void InitializeComponents() 
     {
-        saveLocation = Path.Combine(Application.persistentDataPath, "saveData.json");
+        currentSaveLocation = Path.Combine(Application.persistentDataPath, loadSaveLocation);
         Debug.Log(Application.persistentDataPath);
         inventoryController = FindAnyObjectByType<InventoryController>();
         hotbarController = FindAnyObjectByType<HotbarController>(FindObjectsInactive.Include);
         chests = FindObjectsByType<Chest>(FindObjectsSortMode.None);
         soundEffectManager = FindAnyObjectByType<SoundEffectManager>();
         shops = FindObjectsByType<ShopNPC>(FindObjectsSortMode.None);
+    }
+
+    public void SaveCheck() 
+    {
+        
     }
 
     public void SaveGame() 
@@ -49,7 +59,7 @@ public class SaveController : MonoBehaviour
             soundVolume = soundEffectManager.ReturnVolume(),
         };
 
-        File.WriteAllText(saveLocation, JsonUtility.ToJson(saveData));
+        File.WriteAllText(currentSaveLocation, JsonUtility.ToJson(saveData));
     }
 
     private List<ShopInstanceData> GetShopStates() 
@@ -96,9 +106,9 @@ public class SaveController : MonoBehaviour
 
     public void LoadGame() 
     {
-        if (File.Exists(saveLocation)) 
+        if (File.Exists(currentSaveLocation)) 
         {
-            SaveData saveData = JsonUtility.FromJson<SaveData>(File.ReadAllText(saveLocation));
+            SaveData saveData = JsonUtility.FromJson<SaveData>(File.ReadAllText(currentSaveLocation));
 
             GameObject.FindGameObjectWithTag("Player").transform.position = saveData.playerPosition;
 
