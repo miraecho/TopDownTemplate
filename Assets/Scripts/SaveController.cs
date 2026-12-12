@@ -5,6 +5,7 @@ using System.Linq;
 using Unity.Cinemachine;
 using UnityEditor.Overlays;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class SaveController : MonoBehaviour
 {
@@ -18,13 +19,25 @@ public class SaveController : MonoBehaviour
     private Chest[] chests;
     private ShopNPC[] shops; //Track shops in scene
     private SoundEffectManager soundEffectManager;
+    public static SaveController Instance { get; private set;}
+
+    private void Awake()
+    {
+        if (Instance != null && Instance != this) 
+        {
+            Destroy(gameObject);
+            return;
+        }
+
+        // Set this as the active instance and keep it across scenes
+        Instance = this;
+        DontDestroyOnLoad(gameObject);
+    }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        SaveCheck();
-        InitializeComponents();
-        LoadGame();
+
     }
 
     private void InitializeComponents() 
@@ -38,9 +51,30 @@ public class SaveController : MonoBehaviour
         shops = FindObjectsByType<ShopNPC>(FindObjectsSortMode.None);
     }
 
-    public void SaveCheck() 
+    public void NewGameStart() 
     {
-        
+        SceneManager.LoadScene(0);
+        InitializeComponents();
+    }
+
+    public void SaveCheck(int s) 
+    {
+        if (s == 1) 
+        {
+            loadSaveLocation = saveLocation1;
+        }
+        else if (s == 2)
+        {
+            loadSaveLocation = saveLocation2;
+        }
+        else if (s == 3)
+        {
+            loadSaveLocation = saveLocation3;
+        }
+
+        SceneManager.LoadScene(0);
+        InitializeComponents();
+        LoadGame();
     }
 
     public void SaveGame() 
