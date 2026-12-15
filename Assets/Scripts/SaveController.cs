@@ -14,6 +14,9 @@ public class SaveController : MonoBehaviour
     private string saveLocation1 = "saveData1.json";
     private string saveLocation2 = "saveData2.json";
     private string saveLocation3 = "saveData3.json";
+    private string continueLocation = "continueData.json";
+    public string continueLoadLocation;
+    public int continueSaveNumber = 1;
     private InventoryController inventoryController;
     private HotbarController hotbarController;
     private Chest[] chests;
@@ -43,6 +46,7 @@ public class SaveController : MonoBehaviour
     private void InitializeComponents() 
     {
         currentSaveLocation = Path.Combine(Application.persistentDataPath, loadSaveLocation);
+        loadSaveLocation = Path.Combine(Application.persistentDataPath, continueLoadLocation);
         Debug.Log(Application.persistentDataPath);
         inventoryController = FindAnyObjectByType<InventoryController>();
         hotbarController = FindAnyObjectByType<HotbarController>(FindObjectsInactive.Include);
@@ -94,6 +98,45 @@ public class SaveController : MonoBehaviour
         };
 
         File.WriteAllText(currentSaveLocation, JsonUtility.ToJson(saveData));
+
+        SaveData continueData;
+
+        if (currentSaveLocation[currentSaveLocation.Length - 6] == '1') 
+        {
+            continueData = new SaveData
+            {
+                continueSaveNumber = 1,
+            };
+
+        }
+
+        else if (currentSaveLocation[currentSaveLocation.Length - 6] == '2')
+        {
+            continueData = new SaveData
+            {
+                continueSaveNumber = 2,
+            };
+
+        }
+
+        else if (currentSaveLocation[currentSaveLocation.Length - 6] == '3')
+        {
+            continueData = new SaveData
+            {
+                continueSaveNumber = 3,
+            };
+
+        }
+        else 
+        {
+            continueData = new SaveData
+            {
+                continueSaveNumber = 1,
+            };
+
+        }
+
+        File.WriteAllText(loadSaveLocation, JsonUtility.ToJson(continueData));
     }
 
     private List<ShopInstanceData> GetShopStates() 
