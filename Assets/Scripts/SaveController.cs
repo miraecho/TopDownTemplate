@@ -81,7 +81,7 @@ public class SaveController : MonoBehaviour
         LoadGame();
     }
 
-    public void SaveGame() 
+    public void SaveGame(int s) 
     {
         SaveData saveData = new SaveData
         {
@@ -109,7 +109,6 @@ public class SaveController : MonoBehaviour
             };
 
         }
-
         else if (currentSaveLocation[currentSaveLocation.Length - 6] == '2')
         {
             continueData = new SaveData
@@ -118,7 +117,6 @@ public class SaveController : MonoBehaviour
             };
 
         }
-
         else if (currentSaveLocation[currentSaveLocation.Length - 6] == '3')
         {
             continueData = new SaveData
@@ -181,8 +179,25 @@ public class SaveController : MonoBehaviour
         return chestStates;
     }
 
+    public void ContinueGame() 
+    {
+        if (File.Exists(continueLoadLocation)) 
+        {
+            SaveData continueData = JsonUtility.FromJson<SaveData>(File.ReadAllText(continueLoadLocation));
+            continueSaveNumber = continueData.continueSaveNumber;
+
+            if (continueSaveNumber == 1) currentSaveLocation = Path.Combine(Application.persistentDataPath, saveLocation1);
+            else if (continueSaveNumber == 2) currentSaveLocation = Path.Combine(Application.persistentDataPath, saveLocation2);
+            else if (continueSaveNumber == 3) currentSaveLocation = Path.Combine(Application.persistentDataPath, saveLocation3);
+            else currentSaveLocation = Path.Combine(Application.persistentDataPath, saveLocation1);
+
+            LoadGame();
+        }
+    }
+
     public void LoadGame() 
     {
+        SceneManager.LoadScene(0);
         if (File.Exists(currentSaveLocation)) 
         {
             SaveData saveData = JsonUtility.FromJson<SaveData>(File.ReadAllText(currentSaveLocation));
@@ -210,7 +225,7 @@ public class SaveController : MonoBehaviour
         }
         else 
         {
-            SaveGame();
+            //SaveGame();
 
             inventoryController.SetInventoryItems(new List<InventorySaveData>());
             hotbarController.SetHotbarItems(new List<InventorySaveData>());

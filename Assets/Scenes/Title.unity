@@ -584,7 +584,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &361625650
 RectTransform:
   m_ObjectHideFlags: 0
@@ -598,8 +598,8 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1148531887}
-  - {fileID: 536360263}
   - {fileID: 681864039}
+  - {fileID: 536360263}
   - {fileID: 1323813950}
   - {fileID: 766220763}
   m_Father: {fileID: 1940680444}
@@ -977,6 +977,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SaveController
   loadSaveLocation: 
+  continueLoadLocation: 
+  continueSaveNumber: 1
 --- !u!4 &653137750
 Transform:
   m_ObjectHideFlags: 0
