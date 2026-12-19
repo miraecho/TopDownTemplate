@@ -97,6 +97,10 @@ public class SaveController : MonoBehaviour
             soundVolume = soundEffectManager.ReturnVolume(),
         };
 
+        if (s == 1) currentSaveLocation = Path.Combine(Application.persistentDataPath, saveLocation1);
+        else if (s == 2) currentSaveLocation = Path.Combine(Application.persistentDataPath, saveLocation2);
+        else if (s == 3) currentSaveLocation = Path.Combine(Application.persistentDataPath, saveLocation3);
+
         File.WriteAllText(currentSaveLocation, JsonUtility.ToJson(saveData));
 
         SaveData continueData;
