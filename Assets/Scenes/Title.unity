@@ -708,7 +708,7 @@ MonoBehaviour:
     m_NormalColor: {r: 0.19607843, g: 0.58431375, b: 0.4449311, a: 1}
     m_HighlightedColor: {r: 0.4752936, g: 0.6377357, b: 0.53979266, a: 1}
     m_PressedColor: {r: 0.06414379, g: 0.5396226, b: 0.2541914, a: 1}
-    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_SelectedColor: {r: 0.19607843, g: 0.58431375, b: 0.44313726, a: 1}
     m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
@@ -841,7 +841,7 @@ MonoBehaviour:
     m_NormalColor: {r: 0.19607843, g: 0.58431375, b: 0.44313726, a: 1}
     m_HighlightedColor: {r: 0.4745098, g: 0.6392157, b: 0.5411765, a: 1}
     m_PressedColor: {r: 0.0627451, g: 0.5411765, b: 0.25490198, a: 1}
-    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_SelectedColor: {r: 0.19607843, g: 0.58431375, b: 0.44313726, a: 1}
     m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
@@ -973,7 +973,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 653137748}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 889d04bdbc7a9c1418cd839df10c4cfb, type: 3}
+  m_Script: {fileID: 11500000, guid: 19a8ae69fe75c0349ab9acf0de690058, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SaveController
   loadSaveLocation: 
@@ -1057,7 +1057,7 @@ MonoBehaviour:
     m_NormalColor: {r: 0.19607843, g: 0.58431375, b: 0.44313726, a: 1}
     m_HighlightedColor: {r: 0.4745098, g: 0.6392157, b: 0.5411765, a: 1}
     m_PressedColor: {r: 0.0627451, g: 0.5411765, b: 0.25490198, a: 1}
-    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_SelectedColor: {r: 0.19607843, g: 0.58431375, b: 0.44313726, a: 1}
     m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
@@ -1579,7 +1579,7 @@ MonoBehaviour:
     m_NormalColor: {r: 0.19607843, g: 0.58431375, b: 0.44313726, a: 1}
     m_HighlightedColor: {r: 0.4745098, g: 0.6392157, b: 0.5411765, a: 1}
     m_PressedColor: {r: 0.0627451, g: 0.5411765, b: 0.25490198, a: 1}
-    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_SelectedColor: {r: 0.19607843, g: 0.58431375, b: 0.44313726, a: 1}
     m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
@@ -1784,7 +1784,7 @@ MonoBehaviour:
     m_NormalColor: {r: 0.19607843, g: 0.58431375, b: 0.44313726, a: 1}
     m_HighlightedColor: {r: 0.4745098, g: 0.6392157, b: 0.5411765, a: 1}
     m_PressedColor: {r: 0.0627451, g: 0.5411765, b: 0.25490198, a: 1}
-    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_SelectedColor: {r: 0.19607843, g: 0.58431375, b: 0.44313726, a: 1}
     m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
@@ -2293,7 +2293,7 @@ MonoBehaviour:
     m_NormalColor: {r: 0.19607843, g: 0.58431375, b: 0.44313726, a: 1}
     m_HighlightedColor: {r: 0.4745098, g: 0.6392157, b: 0.5411765, a: 1}
     m_PressedColor: {r: 0.0627451, g: 0.5411765, b: 0.25490198, a: 1}
-    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_SelectedColor: {r: 0.19607843, g: 0.58431375, b: 0.44313726, a: 1}
     m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
@@ -2734,7 +2734,7 @@ MonoBehaviour:
     m_NormalColor: {r: 0.19607843, g: 0.58431375, b: 0.44313726, a: 1}
     m_HighlightedColor: {r: 0.4745098, g: 0.6392157, b: 0.5411765, a: 1}
     m_PressedColor: {r: 0.0627451, g: 0.5411765, b: 0.25490198, a: 1}
-    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_SelectedColor: {r: 0.19607843, g: 0.58431375, b: 0.44313726, a: 1}
     m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
@@ -3880,7 +3880,7 @@ MonoBehaviour:
     m_NormalColor: {r: 0.19607843, g: 0.58431375, b: 0.44313726, a: 1}
     m_HighlightedColor: {r: 0.4745098, g: 0.6392157, b: 0.5411765, a: 1}
     m_PressedColor: {r: 0.0627451, g: 0.5411765, b: 0.25490198, a: 1}
-    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_SelectedColor: {r: 0.19607843, g: 0.58431375, b: 0.44313726, a: 1}
     m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1

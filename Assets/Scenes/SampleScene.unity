@@ -8060,7 +8060,7 @@ MonoBehaviour:
     m_NormalColor: {r: 0.19607843, g: 0.58431375, b: 0.44313726, a: 1}
     m_HighlightedColor: {r: 0.4745098, g: 0.6392157, b: 0.5411765, a: 1}
     m_PressedColor: {r: 0.0627451, g: 0.5411765, b: 0.25490198, a: 1}
-    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_SelectedColor: {r: 0.19607843, g: 0.58431375, b: 0.44313726, a: 1}
     m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
@@ -12617,6 +12617,8 @@ GameObject:
   - component: {fileID: 1406820660}
   - component: {fileID: 1406820664}
   - component: {fileID: 1406820663}
+  - component: {fileID: 1406820666}
+  - component: {fileID: 1406820665}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -12941,6 +12943,31 @@ MonoBehaviour:
   m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteLibrary
   m_Library: []
   m_SpriteLibraryAsset: {fileID: 7108339969198208228, guid: b501521464b8f49409b4528d78f64c12, type: 3}
+--- !u!114 &1406820665
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1406820655}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35aca6c7de85f374bb05c4a1f3b571f5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+--- !u!114 &1406820666
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1406820655}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d373a0ae27b38ee439c943170f1b71e9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  playerHealth: 3
 --- !u!1 &1410310149
 GameObject:
   m_ObjectHideFlags: 0
@@ -34549,7 +34576,7 @@ MonoBehaviour:
     m_NormalColor: {r: 0.19607843, g: 0.58431375, b: 0.44313726, a: 1}
     m_HighlightedColor: {r: 0.4745098, g: 0.6392157, b: 0.5411765, a: 1}
     m_PressedColor: {r: 0.0627451, g: 0.5411765, b: 0.25490198, a: 1}
-    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_SelectedColor: {r: 0.19607843, g: 0.58431375, b: 0.44313726, a: 1}
     m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
@@ -34682,7 +34709,7 @@ MonoBehaviour:
     m_NormalColor: {r: 0.19607843, g: 0.58431375, b: 0.44313726, a: 1}
     m_HighlightedColor: {r: 0.4745098, g: 0.6392157, b: 0.5411765, a: 1}
     m_PressedColor: {r: 0.0627451, g: 0.5411765, b: 0.25490198, a: 1}
-    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_SelectedColor: {r: 0.19607843, g: 0.58431375, b: 0.44313726, a: 1}
     m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
